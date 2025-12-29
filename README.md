@@ -24,7 +24,6 @@ You can click the Preview link to take a look at your changes.
   <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
     <br /> <br>
-  <img align='center' src="https://github-readme-stats.vercel.app/api/top-langs/?username=harish-chandar&layout=compact&theme=tokyonight"/>
 <h3 style="font-family: monospace;"> Computer Science | Software Development | Artificial Intelligence | Autonomous Driving </h3>
 </div> 
 
