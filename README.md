@@ -28,11 +28,11 @@ You can click the Preview link to take a look at your changes.
 </div> 
 
 ## 💼 Experience:  
-**Spring 2025 – Present:** Chief Back-End Developer of the new Peer Tutoring website for the Illinois Math and Science Academy   
-**Fall 2024 – Present:** Researching Trajectory Prediction Technologies in Construction Zones for Autonomous Driving with Carnegie Mellon University   
-**Spring 2024 – Present:** Full-Stack Software Developer for the Illinois Association for Gifted Children   
+**Spring 2025 – Winter 2026:** Chief Back-End Developer of the new Peer Tutoring website for the Illinois Math and Science Academy   
+**Fall 2024 – Spring 2026:** Researching Trajectory Prediction Technologies in Construction Zones for Autonomous Driving with Carnegie Mellon University   
+**Spring 2024 – Spring 2026:** Full-Stack Software Developer for the Illinois Association for Gifted Children   
   Learning Enrichment Engine Project Website: (https://iagc.imsa.edu/)  
-**Summer 2025:** React Native and ElectronJS Developer at Alchemy Software LLC   
+**Summer 2025 and 2026:** React Native and ElectronJS Developer at Alchemy Software LLC   
   Developing Half Full for Mobile and Desktop: (https://halffull.pro)   
 **Summer and Fall 2024:** Computer Science Tutor at Infinity Tutoring (https://infinitytutoring4.wixsite.com/mysite)  
 **Spring 2024:** Interned as a React JS Front-End Developer and Market Researcher at Venture Point  
