@@ -24,20 +24,8 @@ You can click the Preview link to take a look at your changes.
   <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
     <br /> <br>
-<h3 style="font-family: monospace;"> Computer Science | Software Development | Artificial Intelligence | Autonomous Driving </h3>
+<h3 style="font-family: monospace;"> Computer Science | Software Development | Artificial Intelligence | Cloud and Systems </h3>
 </div> 
-
-## 💼 Experience:  
-**Spring 2025 – Winter 2026:** Chief Back-End Developer of the new Peer Tutoring website for the Illinois Math and Science Academy   
-**Fall 2024 – Spring 2026:** Researching Trajectory Prediction Technologies in Construction Zones for Autonomous Driving with Carnegie Mellon University   
-**Spring 2024 – Spring 2026:** Full-Stack Software Developer for the Illinois Association for Gifted Children   
-  Learning Enrichment Engine Project Website: (https://iagc.imsa.edu/)  
-**Summer 2025 and 2026:** React Native and ElectronJS Developer at Alchemy Software LLC   
-  Developing Half Full for Mobile and Desktop: (https://halffull.pro)   
-**Summer and Fall 2024:** Computer Science Tutor at Infinity Tutoring (https://infinitytutoring4.wixsite.com/mysite)  
-**Spring 2024:** Interned as a React JS Front-End Developer and Market Researcher at Venture Point  
-  (http://linkedin.com/company/venturepointstudio) with Guido Trevisan  
-
 <!--
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)	![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)   
 ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white)    
